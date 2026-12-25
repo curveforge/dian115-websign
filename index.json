@@ -62,6 +62,25 @@
         "网站",
         "CookieCloud"
       ]
+    },
+    {
+      "id": "websign.daily-checkin",
+      "name": "网站签到",
+      "version": "1.1.2",
+      "author": "职业法师刘海柱",
+      "description": "多站点每日签到：每个站点可选择 Cookie、账号密码或 CookieCloud 登录，可按站点选择走 Dian115 代理或直连；支持每天固定时刻或时间段内随机自动签到，记录结果与近 7 天趋势。",
+      "homepage": "https://github.com/curveforge/dian115-websign",
+      "repository_url": "https://github.com/curveforge/dian115-websign",
+      "changelog": "补上插件仓库地址（已装插件卡片不再显示「未提供仓库」）。",
+      "source_url": "https://raw.githubusercontent.com/curveforge/dian115-websign/main/packages/websign-1.1.2.dian115p",
+      "sha256": "b113a77649531460f122e1825c36504a54c2d0bcadfba9dd1511365e0dd2d808",
+      "delivery": "protected-v4",
+      "keywords": [
+        "签到",
+        "每日任务",
+        "网站",
+        "CookieCloud"
+      ]
     }
   ]
 }

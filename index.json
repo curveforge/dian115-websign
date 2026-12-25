@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "repository": {
+    "id": "websign",
+    "name": "网站签到 · 自建源",
+    "homepage": "https://github.com/curveforge/dian115-websign"
+  },
+  "plugins": [
+    {
+      "id": "websign.daily-checkin",
+      "name": "网站签到",
+      "version": "1.0.1",
+      "author": "职业法师刘海柱",
+      "description": "多站点每日签到：每个站点可选择 Cookie、账号密码或 CookieCloud 登录，可按站点选择走 Dian115 代理或直连，自动记录结果与近 7 天趋势。",
+      "homepage": "https://github.com/curveforge/dian115-websign",
+      "repository_url": "https://github.com/curveforge/dian115-websign",
+      "changelog": "首个在线更新版本：多站点签到、Cookie / 账号密码 / CookieCloud 登录、按站点选 Dian115 代理或直连、每天 07:30 自动签到与记录页。",
+      "source_url": "https://raw.githubusercontent.com/curveforge/dian115-websign/main/packages/websign-1.0.1.dian115p",
+      "sha256": "44b0194caf3ae1069eaf5e943787dbfec3088ce0c202bc271e16cfda96fe063c",
+      "delivery": "protected-v4",
+      "keywords": [
+        "签到",
+        "每日任务",
+        "网站",
+        "CookieCloud"
+      ]
+    }
+  ]
+}
